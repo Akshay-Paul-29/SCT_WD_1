@@ -1,0 +1,102 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Orbitron', sans-serif;
+}
+
+/* Body */
+body {
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    z-index: 1000;
+    background: rgba(0,0,0,0);
+    transition: background 0.5s ease, box-shadow 0.5s ease;
+}
+
+nav.scrolled {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Logo */
+.logo {
+    font-size: 1.8rem;
+    color: #fff;
+    transition: transform 0.4s ease, text-shadow 0.4s ease;
+}
+
+/* Menu */
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1rem;
+    position: relative;
+    transition: color 0.4s ease, text-shadow 0.4s ease;
+}
+
+/* Hover underline animation */
+.menu li a::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -5px;
+    width: 0;
+    height: 3px;
+    background: currentColor;
+    transition: 0.4s ease;
+    transform: translateX(-50%);
+}
+
+.menu li a:hover::after {
+    width: 100%;
+}
+
+/* Active Menu */
+.menu li a.active {
+    text-shadow: 0 0 10px currentColor, 0 0 20px currentColor;
+}
+
+/* Section styling */
+section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px;
+    color: #fff;
+    transition: background 0.5s ease;
+}
+
+#home { background: #1a1a2e; }
+#about { background: #162447; }
+#services { background: #1f4068; }
+#portfolio { background: #e43f5a; }
+#contact { background: #903749; }
+
+section h1, section h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+section p {
+    font-size: 1.2rem;
+}
